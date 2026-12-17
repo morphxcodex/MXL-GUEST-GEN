@@ -9,7 +9,7 @@
 
 [![Owner](https://img.shields.io/badge/Owner-@ItsMorphx-FF007F?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MorphxLeaks)
 [![Channel](https://img.shields.io/badge/Channel-Morphx__Leaks-00F0FF?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Morphx_Leaks)
-[![Version](https://img.shields.io/badge/Version-3.1.0-9D00FF?style=for-the-badge&logo=python&logoColor=white)]()
+[![Version](https://img.shields.io/badge/Version-2.1.0-9D00FF?style=for-the-badge&logo=python&logoColor=white)]()
 
 <br/>
 
