@@ -22,8 +22,8 @@
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/morphxcodex/MXL-GUEST-GEN-OB56.git
-cd MXL-GUEST-GEN-OB56
+git clone https://github.com/morphxcodex/MXL-GUEST-GEN.git
+cd MXL-GUEST-GEN
 pip install aiohttp cryptography
 ls
 python3 MXL_GUEST_GEN.py
